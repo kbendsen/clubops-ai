@@ -1,0 +1,38 @@
+[
+  {
+    "school": "University of Illinois",
+    "region": "Bay Area Illini",
+    "event_title": "Football 1",
+    "event_type": "Game Watch",
+    "date": "",
+    "time": "",
+    "venue": "",
+    "address": "",
+    "rsvp_link": "",
+    "details": ""
+  },
+  {
+    "school": "University of Illinois",
+    "region": "Bay Area Illini",
+    "event_title": "Football 2",
+    "event_type": "Game Watch",
+    "date": "May 14",
+    "time": "9:00 AM",
+    "venue": "",
+    "address": "",
+    "rsvp_link": "",
+    "details": ""
+  },
+  {
+    "school": "University of Illinois",
+    "region": "Bay Area Illini",
+    "event_title": "Football 3",
+    "event_type": "Game Watch",
+    "date": "May 14",
+    "time": "9:00 AM",
+    "venue": "Underdogs Cantina",
+    "address": "",
+    "rsvp_link": "",
+    "details": ""
+  }
+]
